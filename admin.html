@@ -1,40 +1,135 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>BIG ANGEL - ADMIN DASHBOARD - FOUNDER ONLY</title><style>*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}body{background:#0A1F44;color:#fff}.top{background:#000;padding:15px;text-align:center}.top h1{color:#C9A227}.wrap{max-width:650px;margin:auto;padding:15px}.card{background:#fff;color:#1A2332;border-radius:14px;padding:18px;margin-bottom:14px}input{width:100%;padding:12px;margin:7px 0;border:1px solid #ddd;border-radius:10px}.btn{background:#C9A227;color:#0A1F44;border:none;padding:13px;border-radius:10px;width:100%;font-weight:800;cursor:pointer}.hidden{display:none}.user-row{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}.mini-btn{padding:6px 10px;border:none;border-radius:20px;font-weight:700;cursor:pointer;font-size:12px;margin:2px}.log-row{padding:9px 0;border-bottom:1px solid #eee;font-size:13px}.badge{background:#0B7A43;color:#fff;font-size:11px;padding:3px 7px;border-radius:20px}.badge2{background:#FFF3CD;color:#7A5A00;font-size:11px;padding:3px 7px;border-radius:20px}</style></head><body>
-<div class="top"><h1>👑 BIG ANGEL - ADMIN DASHBOARD</h1><p style="color:#fff;font-size:13px">PRIVATE ROOM - FOUNDER ONLY - Maynard Aidan Daniel<br>NOT FOR PEOPLE! ONLY YOU!</p></div>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIG ANGEL - Help Changes Everything</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}
+body{background:#F6F7F9;color:#1A2332;padding-bottom:80px}
+.top{background:#fff;padding:12px 15px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.logo{display:flex;align-items:center;gap:8px}.logo-icon{width:38px;height:38px;background:#FFC107;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px}.logo b{font-size:17px;letter-spacing:.5px}.logo b span{color:#FFC107}
+.top-right{display:flex;gap:10px;align-items:center}.bell{width:38px;height:38px;background:#F2F3F5;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;position:relative}.bell i{position:absolute;top:6px;right:8px;width:8px;height:8px;background:#E11D48;border-radius:50%}
+.top-pic{width:38px;height:38px;border-radius:50%;background:#0A1F44;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;overflow:hidden}.top-pic img{width:100%;height:100%;object-fit:cover}
+.wrap{max-width:580px;margin:auto}
+.hero{margin:14px 15px;border-radius:18px;overflow:hidden;position:relative;height:210px;background:#0A1F44;color:#fff}
+.hero img{width:100%;height:100%;object-fit:cover;opacity:.85}
+.hero-text{position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.7))}
+.hero-text h1{font-size:24px;line-height:1.2}.hero-text h1 span{color:#FFC107}.hero-text p{font-size:13px;opacity:.9;margin-top:4px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:12px 15px;box-shadow:0 2px 12px rgba(0,0,0,.05)}
+input,textarea,select{width:100%;padding:12px;margin:7px 0;border:1px solid #E5E7EB;border-radius:12px;font-size:15px;outline:none;background:#F8F9FB}
+.btn{background:#111827;color:#fff;border:none;padding:13px;border-radius:12px;width:100%;font-weight:800;font-size:15px;cursor:pointer}
+.btn-gold{background:#FFC107;color:#111827}
+.small{font-size:12px;color:#8A94A6;text-align:center;margin-top:8px;line-height:1.5}
+.hidden{display:none}
+.cat-row{display:flex;gap:10px;overflow-x:auto;padding:4px 2px;scrollbar-width:none}.cat-row::-webkit-scrollbar{display:none}
+.cat-item{min-width:78px;text-align:center;cursor:pointer;padding:8px 4px;border-radius:14px}.cat-item.on{background:#FFF7CC;border:2px solid #FFC107}
+.cat-icon{width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:auto}.cat-item p{font-size:12px;font-weight:700;margin-top:6px}
+.sub-item{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #F1F2F4;cursor:pointer}.sub-icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0}.sub-item b{font-size:15px}.sub-item small{color:#6B7280;font-size:12px}.arrow{margin-left:auto;color:#9CA3AF;font-size:20px}
+.need-card{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #F1F2F4}.need-pic{width:64px;height:64px;border-radius:12px;background:#EEE;overflow:hidden;flex-shrink:0}.need-pic img{width:100%;height:100%;object-fit:cover}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0 14px;border-top:1px solid #EEE;z-index:30;max-width:580px;margin:auto}.bottom button{border:none;background:none;font-size:11px;font-weight:700;color:#9CA3AF;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}.bottom button.on{color:#111827}.bottom .plus{width:52px;height:52px;background:#FFC107;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:#111827;margin-top:-26px;box-shadow:0 6px 16px rgba(255,193,7,.5)}
+.tabs{display:flex;gap:8px;margin:10px 0}.tabs button{flex:1;padding:10px;border:none;border-radius:20px;font-weight:700;cursor:pointer;background:#EEF1F5}.tabs button.on{background:#111827;color:#fff}
+.avatar{width:44px;height:44px;border-radius:50%;background:#111827;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;overflow:hidden;flex-shrink:0}.avatar img{width:100%;height:100%;object-fit:cover}
+.post-img{width:100%;border-radius:12px;margin-top:10px;max-height:320px;object-fit:cover}
+.comment{background:#F2F4F7;padding:8px 11px;border-radius:10px;margin-top:7px;font-size:14px}
+.room{position:fixed;top:0;left:0;right:0;bottom:0;background:#F6F7F9;z-index:50;overflow-y:auto;padding:14px}
+.room-top{background:#111827;color:#fff;padding:14px;border-radius:14px;display:flex;justify-content:space-between;align-items:center}
+</style>
+</head>
+<body>
+<div class="top"><div class="logo"><div class="logo-icon">👼</div><b>BIG ANGEL</b></div><div class="top-right"><div class="bell">🔔<i></i></div><div class="top-pic" id="topPic" onclick="openMyDashboard()">M</div></div></div>
 <div class="wrap">
-<div id="loginBox" class="card"><h2>Admin Login - Private Room</h2><p style="font-size:13px;color:#666">Only danielnamuhindura@gmail.com can enter! Others will be blocked!</p><input id="email" type="email" placeholder="Admin Email"><input id="pass" type="password" placeholder="Admin Password"><button class="btn" onclick="adminLogin()">ENTER MY PRIVATE ROOM</button><div id="msg"></div><p style="font-size:12px;color:#888;margin-top:8px;text-align:center">This is APART link! People don't know this link! Only you!</p></div>
-<div id="dashBox" class="hidden">
-<div class="card"><h3>👑 Welcome Founder Maynard!</h3><p style="font-size:13px">This is your Private Room - Check Everything Here!</p><div style="display:flex;gap:8px;margin:12px 0"><div style="flex:1;background:#0A1F44;color:#fff;padding:12px;border-radius:12px;text-align:center"><b id="sU">0</b><br><small>Users</small></div><div style="flex:1;background:#C9A227;padding:12px;border-radius:12px;text-align:center"><b id="sP">0</b><br><small>Posts</small></div><div style="flex:1;background:#0B7A43;color:#fff;padding:12px;border-radius:12px;text-align:center"><b id="sV">0</b><br><small>Verified</small></div><div style="flex:1;background:#C8102E;color:#fff;padding:12px;border-radius:12px;text-align:center"><b id="sA">0</b><br><small>Activities</small></div></div><button class="btn" style="background:#0A1F44;color:#fff" onclick="location.href='https://danielnamuhindura.github.io/big-angel-help/'">GO TO SITTING ROOM - SOCIAL MEDIA</button></div>
-<div class="card"><h3>🔴 LIVE ACTIVITY - Who Did What?</h3><div id="activity"></div></div>
-<div class="card"><h3>👥 PEOPLE - Who Wants VERIFY / APPROVE?</h3><div id="users"></div></div>
-<div class="card"><h3>📝 POSTS - Who Posted? Verify / Delete Fake!</h3><div id="posts"></div></div>
-<div class="card"><h3>⚠️ WAITING FOR APPROVAL</h3><div id="pending"></div></div>
-</div></div>
+<!-- LOGIN / SIGNUP -->
+<div id="authBox" class="card" style="text-align:center">
+<div style="width:90px;height:90px;background:#FFC107;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;margin:auto">👼</div>
+<h1 style="margin-top:10px">BIG ANGEL</h1><p style="color:#666;font-size:13px">Help changes everything<br>Be someone's angel</p>
+<div id="authMsg"></div>
+<div class="tabs"><button id="tabLogin" class="on" onclick="showTab('login')">Login</button><button id="tabSignup" onclick="showTab('signup')">Create Account</button></div>
+<div id="loginForm"><input id="loginEmail" type="email" placeholder="Email Address"><input id="loginPass" type="password" placeholder="Password"><button class="btn" onclick="login()">LOGIN — ENTER SITTING ROOM</button></div>
+<div id="signupForm" class="hidden"><input id="suName" placeholder="Full Name e.g. Maynard Aidan Daniel"><input id="suEmail" type="email" placeholder="Email"><input id="suCountry" placeholder="Country e.g. South Africa"><input id="suCity" placeholder="City e.g. Secunda"><input id="suPass" type="password" placeholder="Password 6+ characters"><input id="suPhoto" type="file" accept="image/*"><button class="btn btn-gold" onclick="signup()">CREATE ACCOUNT</button></div>
+</div>
+
+<div id="appBox" class="hidden">
+<!-- HERO LIKE SCREENSHOT -->
+<div class="hero"><img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800&q=80"><div class="hero-text"><p style="font-size:12px;letter-spacing:1px">BIG ANGEL</p><h1>Help changes<br><span>everything.</span></h1><p>Be someone's angel today.</p></div></div>
+
+<div style="padding:0 15px"><h2 id="helloText">Hello, Maynard ☀️</h2><p style="color:#6B7280;font-size:14px">What do you need help with?</p></div>
+
+<!-- CATEGORIES LIKE SCREENSHOT -->
+<div class="card">
+<div class="cat-row" id="catRow">
+<div class="cat-item on" onclick="selectCat('bills',this)"><div class="cat-icon" style="background:#FEF3C7">🧾</div><p>Bills</p></div>
+<div class="cat-item" onclick="selectCat('food',this)"><div class="cat-icon" style="background:#FEE2E2">🍲</div><p>Food</p></div>
+<div class="cat-item" onclick="selectCat('health',this)"><div class="cat-icon" style="background:#DBEAFE">💊</div><p>Health &<br>Medicine</p></div>
+<div class="cat-item" onclick="selectCat('school',this)"><div class="cat-icon" style="background:#FEF9C3">🎒</div><p>School &<br>Stationery</p></div>
+<div class="cat-item" onclick="selectCat('clothes',this)"><div class="cat-icon" style="background:#E0E7FF">👕</div><p>Clothes</p></div>
+</div>
+<div id="subList"></div>
+</div>
+
+<!-- PEOPLE WHO NEED HELP -->
+<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h3>People who need help</h3><a href="#" onclick="setView('feed');return false" style="font-size:13px;color:#111827;font-weight:700">See all →</a></div><div id="needList"></div></div>
+
+<!-- FEED -->
+<div class="card"><h3>Sitting Room — All Stories</h3><textarea id="postText" rows="2" placeholder="Write your story..."></textarea><select id="postCategory"><option>Need Help — Food</option><option>Need Help — School Fees</option><option>Need Help — Hospital / Medicine</option><option>Need Help — Rent / House</option><option>I Want To Help — I Am Angel</option><option>Thank You Story</option></select><input id="postAmount" placeholder="Amount Needed e.g. R500"><input id="postImage" type="file" accept="image/*"><input id="postVideo" type="file" accept="video/*"><input id="postVoice" type="file" accept="audio/*"><button class="btn btn-gold" onclick="createPost()">POST MY STORY</button></div>
+<div id="feed" style="padding:0 15px"></div>
+<p class="small">BIG ANGEL © 2026 — Founder: Maynard Aidan Daniel<br>Sitting Room - Social Media • Private Room - admin.html APART!</p>
+</div>
+</div>
+
+<!-- BOTTOM MENU LIKE SCREENSHOT -->
+<div class="bottom"><button class="on" onclick="goHome(this)">🏠<span>Home</span></button><button onclick="goSearch(this)">🔍<span>Search</span></button><button onclick="openRequest()"><span class="plus">+</span><span>Request</span></button><button onclick="openMessages(this)">💬<span>Chat</span></button><button onclick="openMyDashboard()">👤<span>Profile</span></button></div>
+
+<div id="roomBox" class="room hidden"><div style="max-width:580px;margin:auto"><div class="room-top"><b id="roomTitle">DASHBOARD</b><button onclick="closeRoom()" style="background:#FFC107;border:none;padding:8px 14px;border-radius:20px;font-weight:800">✕ Close</button></div><div id="roomContent" style="margin-top:14px"></div></div></div>
+
 <script type="module">
-import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
-import {getDatabase,ref,onValue,update,remove} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
-import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
-const ADMIN="danielnamuhindura@gmail.com";
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getDatabase, ref, push, onValue, update, get } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const ADMIN_EMAIL="danielnamuhindura@gmail.com";
 const firebaseConfig={apiKey:"AIzaSyCSUgkOMZTZHb7yZNEcI5pHR_xxVx5SAnE",authDomain:"big-angel-help.firebaseapp.com",databaseURL:"https://big-angel-help-default-rtdb.firebaseio.com",projectId:"big-angel-help",storageBucket:"big-angel-help.firebasestorage.app",messagingSenderId:"701641429802",appId:"1:701641429802:web:9083408c478494b11d4453"};
 const app=initializeApp(firebaseConfig);const db=getDatabase(app);const auth=getAuth(app);
-let users=[],posts=[],acts=[];
-window.adminLogin=async()=>{let e=document.getElementById('email').value.trim();let p=document.getElementById('pass').value;if(e.toLowerCase()!==ADMIN){document.getElementById('msg').innerHTML='<p style="color:red">⛔ BLOCKED! You are NOT Founder! This is Private Room!</p>';return}try{await signInWithEmailAndPassword(auth,e,p);}catch(err){document.getElementById('msg').innerHTML='<p style="color:red">'+err.message+'</p>'}};
-onAuthStateChanged(auth,(u)=>{if(u&&u.emailVerified&&u.email.toLowerCase()===ADMIN){document.getElementById('loginBox').classList.add('hidden');document.getElementById('dashBox').classList.remove('hidden');loadAll();}else if(u&&u.email.toLowerCase()!==ADMIN){document.getElementById('msg').innerHTML='<p style="color:red">⛔ BLOCKED! Only Founder can enter Private Room!</p>';signOut(auth);}});
-function loadAll(){
-onValue(ref(db,'bah_users'),s=>{let v=s.val()||{};users=Object.entries(v).map(([uid,u])=>({...u,uid}));render();});
-onValue(ref(db,'bah_posts'),s=>{let v=s.val()||{};posts=Object.entries(v).map(([id,p])=>({...p,id})).reverse();render();});
-onValue(ref(db,'bah_activity'),s=>{let v=s.val()||{};acts=Object.entries(v).map(([id,a])=>({...a,id})).reverse().slice(0,100);render();});
-}
-window.verifyUser=async(uid)=>{await update(ref(db,'bah_users/'+uid),{verifiedByAdmin:true});alert('User VERIFIED! Approved!')};
-window.deleteUser=async(uid)=>{if(!confirm('Delete this user? Fake user will be removed!'))return;await remove(ref(db,'bah_users/'+uid));alert('User Deleted!')};
-window.verifyPost=async(id)=>{await update(ref(db,'bah_posts/'+id),{verified:true,adminVerified:true});alert('Post VERIFIED! Approved!')};
-window.deletePost=async(id)=>{if(!confirm('Delete this post? Fake post removed!'))return;await remove(ref(db,'bah_posts/'+id));alert('Post Deleted!')};
-function render(){
-document.getElementById('sU').innerText=users.length;document.getElementById('sP').innerText=posts.length;document.getElementById('sV').innerText=posts.filter(p=>p.adminVerified).length;document.getElementById('sA').innerText=acts.length;
-document.getElementById('activity').innerHTML=acts.map(a=>`<div class="log-row"><b>${a.action}</b> - ${a.user} (${a.email})<br><small>${a.detail||''}</small><br><small style="color:#888">${a.timeText||''}</small></div>`).join('')||'No activity yet';
-document.getElementById('users').innerHTML=users.map(u=>`<div class="user-row"><div style="width:46px;height:46px;border-radius:50%;background:#0A1F44;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;overflow:hidden">${u.photo?`<img src="${u.photo}" style="width:100%;height:100%;object-fit:cover">`:(u.name||'A')[0]}</div><div style="flex:1"><b>${u.name}</b><br><small>${u.email} - ${u.city}, ${u.country}</small><br><small>${u.verifiedByAdmin?'✅ VERIFIED BY YOU':'⏳ WAITING FOR YOUR APPROVAL'}</small></div><div><button class="mini-btn" style="background:#0B7A43;color:#fff" onclick="verifyUser('${u.uid}')">VERIFY / APPROVE</button><button class="mini-btn" style="background:#C8102E;color:#fff" onclick="deleteUser('${u.uid}')">DELETE</button></div></div>`).join('')||'No users';
-document.getElementById('posts').innerHTML=posts.map(p=>`<div style="padding:10px 0;border-bottom:1px solid #eee"><b>${p.name}</b> - ${p.cat}<br><small>${p.text.substring(0,120)}</small><br><small>${p.adminVerified?'✅ VERIFIED':'⏳ WAITING APPROVAL'}</small><br><button class="mini-btn" style="background:#0B7A43;color:#fff" onclick="verifyPost('${p.id}')">VERIFY / APPROVE</button><button class="mini-btn" style="background:#C8102E;color:#fff" onclick="deletePost('${p.id}')">DELETE</button></div>`).join('')||'No posts';
-let pendU=users.filter(u=>!u.verifiedByAdmin);let pendP=posts.filter(p=>!p.adminVerified);
-document.getElementById('pending').innerHTML=`<b>${pendU.length} Users Waiting Approval</b><br><b>${pendP.length} Posts Waiting Approval</b><br><small>Click VERIFY / APPROVE above to approve them!</small>`;
-}
-</script></body></html>
+let posts=[];let currentUser=null;let currentProfile={};let tempPhoto='';let myFriends=[];let allMessages=[];let currentCat='bills';
+const CATS={
+bills:{title:'Bills',items:[['🧾','Rent','Need help with rent?'],['⚡','Electricity','Need help with electricity?'],['💧','Water','Need help with water?'],['📶','Internet / Airtime','Need help with internet?'],['🎓','School Fees','Need help with school fees?']]},
+food:{title:'Food',items:[['🛒','Groceries','Need groceries?'],['📦','Food Parcel','Need food parcel?'],['🍼','Baby Food','Need baby food?'],['🍞','Bread and Milk','Need bread and milk?']]},
+health:{title:'Health & Medicine',items:[['💊','Medicine','Need medicine?'],['👨‍⚕️','Doctor','Need doctor?'],['🏥','Hospital','Need hospital help?'],['🏥','Clinic','Need clinic help?']]},
+school:{title:'School & Stationery',items:[['👕','School Uniform','Need school uniform?'],['✏️','Stationery','Need stationery?'],['🎓','School Fees','Need school fees?'],['👟','Shoes','Need shoes?']]},
+clothes:{title:'Clothes',items:[['👕','Clothes','Need clothes?'],['🎒','School Uniform','Need uniform?'],['👟','Shoes','Need shoes?']]}
+};
+async function logActivity(a,d){try{await push(ref(db,'bah_activity'),{user:currentProfile.name||currentUser?.email||'Guest',email:currentUser?.email||'',action:a,detail:d,time:Date.now(),timeText:new Date().toLocaleString()})}catch(e){}}
+window.showTab=(t)=>{document.getElementById('loginForm').classList.toggle('hidden',t!=='login');document.getElementById('signupForm').classList.toggle('hidden',t!=='signup');document.getElementById('tabLogin').classList.toggle('on',t==='login');document.getElementById('tabSignup').classList.toggle('on',t==='signup')};
+document.getElementById('suPhoto')?.addEventListener('change',e=>{let r=new FileReader();r.onload=()=>tempPhoto=r.result;r.readAsDataURL(e.target.files[0])});
+window.signup=async()=>{let n=document.getElementById('suName').value.trim(),e=document.getElementById('suEmail').value.trim(),p=document.getElementById('suPass').value;if(!n||!e||p.length<6){alert('Fill Name, Email, Password 6+');return}try{let c=await createUserWithEmailAndPassword(auth,e,p);await sendEmailVerification(c.user);let prof={name:n,country:document.getElementById('suCountry').value,city:document.getElementById('suCity').value,email:e,photo:tempPhoto,verifiedByAdmin:false,createdAt:Date.now()};await update(ref(db,'bah_users/'+c.user.uid),prof);currentUser=c.user;currentProfile=prof;await logActivity('CREATED ACCOUNT','Created account - '+n);alert('SUCCESS! Check Email, Click Link, Then Login!');showTab('login')}catch(err){alert(err.message)}};
+window.login=async()=>{let e=document.getElementById('loginEmail').value.trim(),p=document.getElementById('loginPass').value;try{let c=await signInWithEmailAndPassword(auth,e,p);if(!c.user.emailVerified){alert('Verify email first! Check inbox!');return}currentUser=c.user;let s=await get(ref(db,'bah_users/'+c.user.uid));currentProfile=s.val()||{};await logActivity('LOGGED IN','Logged in to Sitting Room')}catch(err){alert(err.message)}};
+window.logout=async()=>{await logActivity('LOGGED OUT','Logged out');await signOut(auth);location.reload()};
+onAuthStateChanged(auth,(u)=>{if(u&&u.emailVerified){currentUser=u;onValue(ref(db,'bah_users/'+u.uid),(s)=>{currentProfile=s.val()||{name:u.email};showApp()});listenPosts();listenFriends();listenMessages();}});
+function listenPosts(){onValue(ref(db,'bah_posts'),(s)=>{let v=s.val()||{};posts=Object.entries(v).map(([id,p])=>({...p,id})).reverse();renderFeed();renderNeed();})}
+function listenFriends(){onValue(ref(db,'bah_friends/'+currentUser.uid),(s)=>{myFriends=Object.values(s.val()||{})})}
+function listenMessages(){onValue(ref(db,'bah_messages'),(s)=>{allMessages=Object.entries(s.val()||{}).map(([id,m])=>({...m,id}))})}
+window.showApp=()=>{document.getElementById('authBox').classList.add('hidden');document.getElementById('appBox').classList.remove('hidden');document.getElementById('helloText').innerText='Hello, '+(currentProfile.name?.split(' ')[0]||'Angel')+' ☀️';document.getElementById('topPic').innerHTML=currentProfile.photo?`<img src="${currentProfile.photo}">`:(currentProfile.name||'A')[0];renderCats();renderFeed();renderNeed()};
+window.selectCat=(c,el)=>{currentCat=c;document.querySelectorAll('.cat-item').forEach(x=>x.classList.remove('on'));el.classList.add('on');renderCats()};
+function renderCats(){let d=CATS[currentCat];let icons={bills:'#FEF3C7',food:'#FEE2E2',health:'#DBEAFE',school:'#FEF9C3',clothes:'#E0E7FF'};document.getElementById('subList').innerHTML=`<h3 style="margin:14px 0 4px">${d.title}</h3>`+d.items.map(it=>`<div class="sub-item" onclick="requestHelp('${it[1]}')"><div class="sub-icon" style="background:${icons[currentCat]}">${it[0]}</div><div><b>${it[1]}</b><br><small>${it[2]}</small></div><span class="arrow">›</span></div>`).join('')+`<button class="btn btn-gold" style="margin-top:10px" onclick="requestHelp('${d.title}')">Request help →</button>`}
+window.requestHelp=(what)=>{document.getElementById('postText').value='I need help with '+what+' - Please help me, I am asking for help.';document.getElementById('postCategory').value='Need Help — Food';window.scrollTo(0,document.body.scrollHeight);alert('You selected: '+what+' — Now write your story below and click POST!')};
+window.openRequest=()=>{window.scrollTo(0,document.body.scrollHeight);document.getElementById('postText').focus()};
+window.goHome=(el)=>{document.querySelectorAll('.bottom button').forEach(b=>b.classList.remove('on'));el.classList.add('on');window.scrollTo(0,0)};
+window.goSearch=(el)=>{document.querySelectorAll('.bottom button').forEach(b=>b.classList.remove('on'));el.classList.add('on');let q=prompt('Search stories:');if(q){document.getElementById('feed').innerHTML=posts.filter(p=>p.text.toLowerCase().includes(q.toLowerCase())).map(p=>`<div class="card"><b>${p.name}</b><p>${p.text}</p></div>`).join('')||'No results'}};
+function renderNeed(){document.getElementById('needList').innerHTML=posts.slice(0,3).map(p=>`<div class="need-card"><div class="need-pic">${p.img?`<img src="${p.img}">`:'🧑'}</div><div style="flex:1"><b>${p.name.split('—')[0]}</b><br><small>${p.cat} • ${p.text.substring(0,60)}...</small><br><button class="btn" style="width:auto;padding:6px 12px;font-size:12px;margin-top:6px" onclick="helpPerson('${p.id}')">Help →</button></div></div>`).join('')||'<p style="color:#888;font-size:13px">No people needing help yet. Be first to request!</p>'}
+window.helpPerson=(id)=>{let p=posts.find(x=>x.id===id);document.getElementById('roomTitle').innerText='Help '+p.name;document.getElementById('roomContent').innerHTML=`<div class="card"><h3>${p.name}</h3><p style="margin-top:8px">${p.text}</p>${p.amount?`<b style="color:#EAB308">Needed: ${p.amount}</b>`:''}${p.img?`<img class="post-img" src="${p.img}">`:''}<button class="btn btn-gold" style="margin-top:12px" onclick="sendMessage('${p.uid}','${p.name.replace(/'/g,'')}')">💬 MESSAGE TO HELP</button><button class="btn" style="margin-top:8px" onclick="startVideoCall('${p.uid}','${p.name.replace(/'/g,'')}')">📹 VIDEO CALL TO HELP</button></div>`;document.getElementById('roomBox').classList.remove('hidden')};
+window.createPost=async()=>{let t=document.getElementById('postText').value.trim();if(!t){alert('Write story first');return}let imgF=document.getElementById('postImage').files[0];let vidF=document.getElementById('postVideo').files[0];let voiF=document.getElementById('postVoice').files[0];let read=(f)=>new Promise(r=>{if(!f)r('');else{let x=new FileReader();x.onload=()=>r(x.result);x.readAsDataURL(f)}});let img=await read(imgF);let vid=await read(vidF);let voi=await read(voiF);await push(ref(db,'bah_posts'),{name:(currentProfile.name||currentUser.email)+' — '+(currentProfile.city||'')+', '+(currentProfile.country||''),cat:document.getElementById('postCategory').value,text:t,amount:document.getElementById('postAmount').value,img,video:vid,voice:voi,likes:0,comments:[],verified:false,adminVerified:false,time:'Just now',uid:currentUser.uid,email:currentUser.email});await logActivity('POSTED STORY','Posted: '+t.substring(0,80));document.getElementById('postText').value='';alert('Posted! Reported to Private Room!')};
+window.likePost=async(id)=>{let p=posts.find(x=>x.id===id);await update(ref(db,'bah_posts/'+id),{likes:(p.likes||0)+1})};
+window.addComment=async(id)=>{let inp=document.getElementById('c'+id);let txt=inp.value.trim();if(!txt)return;let p=posts.find(x=>x.id===id);let arr=p.comments||[];arr.push({name:currentProfile.name||currentUser.email,text:txt});await update(ref(db,'bah_posts/'+id),{comments:arr});await logActivity('COMMENTED','Commented: '+txt.substring(0,50))};
+window.sharePost=(id)=>{let p=posts.find(x=>x.id===id);let txt='BIG ANGEL - '+p.name+': '+p.text+' - https://danielnamuhindura.github.io/big-angel-help/';if(navigator.share)navigator.share({title:'BIG ANGEL',text:txt});else{navigator.clipboard.writeText(txt);alert('Link Copied!')}};
+window.startVideoCall=async(uid,name)=>{await logActivity('STARTED VIDEO CALL','Video call with '+name);window.open('https://meet.jit.si/bigangel-'+uid+'-'+currentUser.uid,'_blank')};
+window.sendMessage=async(toUid,toName)=>{let txt=prompt('Message to '+toName+':');if(!txt)return;await push(ref(db,'bah_messages'),{fromUid:currentUser.uid,fromName:currentProfile.name||currentUser.email,toUid,toName,text:txt,time:Date.now()});await logActivity('SENT MESSAGE','Message to '+toName);alert('Message Sent!')};
+window.openMessages=()=>{let mine=allMessages.filter(m=>m.toUid===currentUser.uid||m.fromUid===currentUser.uid);document.getElementById('roomTitle').innerText='💬 CHAT';document.getElementById('roomContent').innerHTML=`<div class="card"><h3>My Chat</h3>${mine.map(m=>`<div class="comment"><b>${m.fromUid===currentUser.uid?'You to '+m.toName:m.fromName}:</b> ${m.text}</div>`).join('')||'No messages yet.'}</div>`;document.getElementById('roomBox').classList.remove('hidden')};
+window.openUserDashboard=async(uid)=>{let s=await get(ref(db,'bah_users/'+uid));let u=s.val()||{name:'Angel'};let up=posts.filter(p=>p.uid===uid);let isMe=uid===currentUser.uid;let isF=myFriends.some(f=>f.uid===uid);document.getElementById('roomTitle').innerText=u.name+' — Profile';document.getElementById('roomContent').innerHTML=`<div class="card" style="text-align:center"><div style="width:100px;height:100px;border-radius:50%;background:#111827;color:#fff;display:flex;align-items:center;justify-content:center;font-size:36px;margin:auto;overflow:hidden">${u.photo?`<img src="${u.photo}" style="width:100%;height:100%;object-fit:cover">`:(u.name||'A')[0]}</div><h2 style="margin-top:10px">${u.name}</h2><p style="color:#666">${u.city}, ${u.country}<br>${u.email}</p><p><span style="background:#0B7A43;color:#fff;padding:4px 10px;border-radius:20px;font-size:12px">${u.verifiedByAdmin?'✅ VERIFIED':'⏳ Pending'}</span></p>${isMe?`<div style="text-align:left;margin-top:12px"><input id="editName" value="${u.name||''}"><input id="editCity" value="${u.city||''}"><input id="editCountry" value="${u.country||''}"><input id="editPhoto" type="file" accept="image/*"><button class="btn btn-gold" onclick="saveMyProfile()">SAVE PROFILE</button></div>`:`<div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-gold" style="flex:1" onclick="addFriend('${uid}','${u.name.replace(/'/g,'')}')">${isF?'✅ FRIEND':'➕ ADD ME'}</button><button class="btn" style="flex:1" onclick="sendMessage('${uid}','${u.name.replace(/'/g,'')}')">💬 MESSAGE</button><button class="btn" style="flex:1;background:#E11D48" onclick="startVideoCall('${uid}','${u.name.replace(/'/g,'')}')">📹 CALL</button></div>`}</div>`+up.map(p=>`<div class="card"><b>${p.cat}</b><p style="margin-top:8px">${p.text}</p>${p.img?`<img class="post-img" src="${p.img}">`:''}</div>`).join('')||'<div class="card">No posts yet</div>';document.getElementById('roomBox').classList.remove('hidden')};
+window.openMyDashboard=()=>{openUserDashboard(currentUser.uid)};
+window.closeRoom=()=>{document.getElementById('roomBox').classList.add('hidden')};
+window.saveMyProfile=async()=>{let n=document.getElementById('editName').value;let c=document.getElementById('editCity').value;let co=document.getElementById('editCountry').value;let f=document.getElementById('editPhoto').files[0];let done=async(ph)=>{let up={name:n,city:c,country:co};if(ph)up.photo=ph;await update(ref(db,'bah_users/'+currentUser.uid),up);await logActivity('CHANGED PROFILE','Changed profile');alert('Profile Updated!');closeRoom()};if(f){let r=new FileReader();r.onload=()=>done(r.result);r.readAsDataURL(f)}else done('')};
+window.addFriend=async(uid,name)=>{await push(ref(db,'bah_friends/'+currentUser.uid),{uid,name,addedAt:Date.now()});await logActivity('ADDED FRIEND','Added '+name);alert('Friend Added!');openUserDashboard(uid)};
+window.setView=(v)=>{window.scrollTo(0,document.body.scrollHeight)};
+window.renderFeed=()=>{document.getElementById('feed').innerHTML=posts.map(p=>`<div class="card"><div style="display:flex;gap:10px;align-items:center"><div class="avatar" onclick="openUserDashboard('${p.uid}')">${(p.name||'A')[0]}</div><div style="flex:1" onclick="openUserDashboard('${p.uid}')"><b>${p.name}</b><br><small style="color:#888">${p.cat}</small> ${p.adminVerified?'<span style="background:#0B7A43;color:#fff;padding:2px 7px;border-radius:20px;font-size:11px">✅ VERIFIED</span>':''}</div><button style="border:none;background:#FFC107;padding:6px 10px;border-radius:20px;font-weight:700;font-size:12px" onclick="openUserDashboard('${p.uid}')">PROFILE</button></div><p style="margin-top:10px">${p.text}</p>${p.amount?`<b style="color:#EAB308">Needed: ${p.amount}</b>`:''}${p.img?`<img class="post-img" src="${p.img}">`:''}${p.video?`<video controls style="width:100%;border-radius:12px;margin-top:10px"><source src="${p.video}"></video>`:''}${p.voice?`<audio controls style="width:100%;margin-top:10px"><source src="${p.voice}"></audio>`:''}<div style="display:flex;justify-content:space-between;margin-top:12px;border-top:1px solid #EEE;padding-top:10px"><button onclick="likePost('${p.id}')" style="border:none;background:none;font-weight:700">Like (${p.likes||0})</button><button style="border:none;background:none;font-weight:700">Comment (${(p.comments||[]).length})</button><button onclick="sharePost('${p.id}')" style="border:none;background:none;font-weight:700">Share</button></div><div>${(p.comments||[]).map(c=>`<div class="comment"><b>${c.name}:</b> ${c.text}</div>`).join('')}</div><div style="display:flex;gap:6px;margin-top:10px"><input id="c${p.id}" placeholder="Write comment..." style="flex:1"><button onclick="addComment('${p.id}')" style="background:#111827;color:#fff;border:none;padding:10px 14px;border-radius:10px">Send</button></div></div>`).join('')||'<div class="card">No stories yet. Be first!</div>'};
+renderCats();
+</script>
+</body>
+</html>
