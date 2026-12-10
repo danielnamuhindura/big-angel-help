@@ -1,154 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BIG ANGEL HELP - Africa Together</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BIG ANGEL APP - Africa Together</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
-body{background:#f0f2f5}
-.top{background:#0a1f44;color:white;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-.top b{font-size:18px}.top b span{color:#FFD700}
-.top input{padding:7px;border-radius:20px;border:none;width:38%;outline:none}
-.top button{background:#FFD700;border:none;padding:7px 12px;border-radius:20px;font-weight:bold;cursor:pointer}
-.wrap{max-width:520px;margin:auto;padding:12px}
-.card{background:white;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
-.logo{text-align:center;padding:10px}
-.logo div{font-size:55px}
-.logo h1{color:#0a1f44;font-size:26px}.logo h1 span{color:#FF8C00}
-.logo p{color:#555;font-size:13px}
-input,textarea,select{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
-.btn{background:#FF8C00;color:white;border:none;padding:12px;border-radius:10px;width:100%;font-weight:bold;font-size:16px;cursor:pointer}
-.btn2{background:#0a1f44}
-.small{font-size:12px;color:#777;text-align:center;margin-top:6px}
-.post-top{display:flex;gap:10px;align-items:center}
-.avatar{width:45px;height:45px;border-radius:50%;background:#FF8C00;color:white;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:20px;overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.badge{background:#00C853;color:white;font-size:11px;padding:2px 6px;border-radius:10px}
-.badge2{background:#FF9800;color:white;font-size:11px;padding:2px 6px;border-radius:10px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Arial,sans-serif}
+body{background:#EEF1F5;color:#1A2332}
+.top{background:#0A1F44;color:#fff;padding:13px 15px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20}
+.top-left{display:flex;align-items:center;gap:9px}.top-left svg{width:36px;height:36px}.top-left b{font-size:16px;letter-spacing:.5px}.top-left b span{color:#C9A227}
+.top input{padding:8px 12px;border-radius:20px;border:none;width:32%;outline:none;font-size:13px}
+.top button{background:#C9A227;color:#0A1F44;border:none;padding:8px 12px;border-radius:20px;font-weight:800;cursor:pointer}
+.wrap{max-width:580px;margin:auto;padding:14px}
+.card{background:#fff;border-radius:16px;padding:18px;margin-bottom:14px;box-shadow:0 4px 18px rgba(10,31,68,.07);border:1px solid #E6EAF0}
+.hero{text-align:center}.hero svg{width:110px;height:110px}.hero h1{color:#0A1F44;font-size:28px;letter-spacing:1px}.hero h1 span{color:#C9A227}.hero p{color:#5A6577;font-size:13px;margin-top:6px;line-height:1.5}
+input,textarea,select{width:100%;padding:12px;margin:7px 0;border:1px solid #D9DEE7;border-radius:10px;font-size:15px;outline:none;background:#F8F9FB}
+.btn{background:#0A1F44;color:#fff;border:none;padding:13px;border-radius:10px;width:100%;font-weight:800;font-size:15px;cursor:pointer}
+.btn-gold{background:#C9A227;color:#0A1F44}.btn-red{background:#C8102E}.btn-green{background:#0B7A43}
+.small{font-size:12px;color:#8A94A6;text-align:center;margin-top:8px;line-height:1.5}
+.tabs{display:flex;gap:8px;margin:14px 0}.tabs button{flex:1;padding:11px;border:none;border-radius:20px;font-weight:700;cursor:pointer;background:#E2E7EE;color:#0A1F44}.tabs button.on{background:#0A1F44;color:#fff}
+.profile{display:flex;gap:14px;align-items:center}.p-pic{width:72px;height:72px;border-radius:50%;background:#0A1F44;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:26px;overflow:hidden;border:3px solid #C9A227;flex-shrink:0}.p-pic img{width:100%;height:100%;object-fit:cover}
+.badge{background:#0B7A43;color:#fff;font-size:11px;padding:4px 8px;border-radius:20px;font-weight:700}.badge2{background:#FFF3CD;color:#7A5A00;font-size:11px;padding:4px 8px;border-radius:20px;font-weight:700}
+.post-top{display:flex;gap:10px;align-items:center}.avatar{width:46px;height:46px;border-radius:50%;background:#0A1F44;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;overflow:hidden;flex-shrink:0}.avatar img{width:100%;height:100%;object-fit:cover}
 .post-img{width:100%;border-radius:12px;margin-top:10px;max-height:380px;object-fit:cover}
-.actions{display:flex;justify-content:space-between;margin-top:10px;border-top:1px solid #eee;padding-top:10px}
-.actions button{border:none;background:none;font-weight:bold;cursor:pointer;font-size:14px;padding:6px}
-.actions button.active{color:#FF8C00}
-.comment-box{display:flex;gap:6px;margin-top:10px}
-.comment-box input{flex:1}
-.comment{ background:#f0f2f5;padding:8px 10px;border-radius:10px;margin-top:7px;font-size:14px}
-.tabs{display:flex;gap:8px;margin-bottom:12px}
-.tabs button{flex:1;padding:10px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;background:#ddd}
-.tabs button.on{background:#0a1f44;color:white}
-.hidden{display:none}
-.verify-box{background:#E8F5E9;border:1px solid #00C853;padding:10px;border-radius:10px;font-size:13px;margin:8px 0}
+.actions{display:flex;justify-content:space-between;margin-top:12px;border-top:1px solid #EEF1F5;padding-top:10px}.actions button{border:none;background:none;font-weight:700;cursor:pointer;font-size:14px;padding:6px;color:#0A1F44}
+.comment-box{display:flex;gap:6px;margin-top:10px}.comment-box input{flex:1}.comment{background:#F2F4F7;padding:9px 11px;border-radius:10px;margin-top:7px;font-size:14px}
+.verify-box{background:#EAF6EE;border:1px solid #B9E2C8;padding:11px;border-radius:10px;font-size:13px;margin:8px 0;color:#0B4D2A;line-height:1.5}
+.hidden{display:none}.label{font-size:12px;font-weight:800;color:#0A1F44;letter-spacing:.5px;margin-top:8px}
+.status{padding:10px;border-radius:10px;font-size:13px;margin:8px 0;text-align:center}
+.admin-card{border:2px solid #C9A227!important;background:#FFFEF5!important}
+.user-row{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}.user-row img{width:48px;height:48px;border-radius:50%;object-fit:cover;background:#0A1F44}
+.mini-btn{padding:6px 10px;border:none;border-radius:20px;font-weight:700;cursor:pointer;font-size:12px;margin:2px}
 </style>
 </head>
 <body>
-<div class="top"><b>BIG ANGEL <span>HELP 👼</span></b><input id="searchInput" placeholder="🔍 Search stories..." oninput="renderFeed()"><button onclick="logout()">Logout</button></div>
+<div class="top"><div class="top-left"><svg viewBox="0 0 100 100"><path d="M48 8 L62 18 L58 28 L70 35 L66 50 L74 58 L60 72 L55 88 L45 90 L38 75 L28 68 L30 52 L20 42 L32 30 L38 18 Z" fill="#C9A227"/><path d="M50 42 C44 34 32 38 32 48 C32 58 50 70 50 70 C50 70 68 58 68 48 C68 38 56 34 50 42 Z" fill="#C8102E"/></svg><b>BIG ANGEL <span>APP</span></b></div><input id="searchInput" placeholder="Search stories..." oninput="renderFeed()"><button onclick="logout()">Logout</button></div>
 <div class="wrap">
-
-<!-- LOGIN / SIGNUP -->
-<div id="authBox" class="card">
-<div class="logo"><div>🤲❤️🌍</div><h1>BIG ANGEL <span>HELP</span></h1><p>Africa Together - Africa We Can - Help Changes Everything</p><p><b>Hands for Hands - Heart Inside Heart</b></p></div>
+<div id="authBox" class="card hero">
+<svg viewBox="0 0 100 100"><path d="M48 8 L62 18 L58 28 L70 35 L66 50 L74 58 L60 72 L55 88 L45 90 L38 75 L28 68 L30 52 L20 42 L32 30 L38 18 Z" fill="#C9A227"/><path d="M50 42 C44 34 32 38 32 48 C32 58 50 70 50 70 C50 70 68 58 68 48 C68 38 56 34 50 42 Z" fill="#C8102E"/><path d="M32 62 Q50 74 68 62" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+<h1>BIG ANGEL <span>APP</span></h1><p><b>Africa Together — Africa We Can</b><br>Hands for Hands • Heart Inside Heart<br>Verified Help. Real Stories. Real Angels.</p>
+<div id="authMsg"></div>
 <div class="tabs"><button id="tabLogin" class="on" onclick="showTab('login')">Login</button><button id="tabSignup" onclick="showTab('signup')">Create Account</button></div>
-<div id="loginForm">
-<input id="loginName" placeholder="Your Name">
-<input id="loginPass" type="password" placeholder="Password">
-<button class="btn btn2" onclick="login()">LOGIN - ENTER APP</button>
-<p class="small">Demo: Create account first, then login. Saved on your phone.</p>
-</div>
+<div id="loginForm"><input id="loginEmail" type="email" placeholder="Email Address"><input id="loginPass" type="password" placeholder="Password"><button class="btn" onclick="login()">LOGIN — ENTER APP</button><p class="small">Secured by Firebase. Your password is private - even Founder cannot see it.</p></div>
 <div id="signupForm" class="hidden">
-<input id="suName" placeholder="Full Name e.g. Maynard Daniel">
-<input id="suCountry" placeholder="Country e.g. South Africa / DRC / Kenya">
-<input id="suCity" placeholder="City e.g. Secunda / Uvira">
-<input id="suPass" type="password" placeholder="Create Password">
-<input id="suPhoto" type="file" accept="image/*">
-<button class="btn" onclick="signup()">CREATE MY ACCOUNT 👼</button>
-</div>
+<p class="label">FULL NAME</p><input id="suName" placeholder="e.g. Maynard Aidan Daniel">
+<p class="label">EMAIL ADDRESS</p><input id="suEmail" type="email" placeholder="e.g. you@gmail.com">
+<p class="label">COUNTRY</p><input id="suCountry" placeholder="e.g. South Africa">
+<p class="label">CITY</p><input id="suCity" placeholder="e.g. Secunda">
+<p class="label">PASSWORD</p><input id="suPass" type="password" placeholder="Create Password - 6+ characters">
+<p class="label">PROFILE PHOTO</p><input id="suPhoto" type="file" accept="image/*">
+<button class="btn btn-gold" onclick="signup()">CREATE ACCOUNT — SEND VERIFICATION EMAIL</button>
+<p class="small">After signup, check Email Inbox / Spam for verification link. Click it, then Login. Founder will verify your story in Admin Panel.</p></div>
 </div>
 
-<!-- MAIN APP -->
 <div id="appBox" class="hidden">
-<div class="card logo"><div>🤲❤️🌍</div><h3 id="welcomeText">Welcome Angel!</h3><p>Share your story. Get verified. Get help.</p></div>
-
-<div class="card">
-<h3>🙏 Share Your Story - Ask For Help</h3>
-<textarea id="postText" rows="3" placeholder="Write your story... e.g. I am Mama in Uvira, I need R500 for my child's school fees..."></textarea>
-<select id="postCategory"><option>Need Help - Food</option><option>Need Help - School Fees</option><option>Need Help - Hospital / Medicine</option><option>Need Help - Rent / House</option><option>I Want To Help - I Am Angel</option><option>Thank You Story</option></select>
-<input id="postAmount" placeholder="Amount Needed e.g. R500 / $20 (optional)">
-<input id="postImage" type="file" accept="image/*">
-<div class="verify-box">✅ <b>To Get VERIFIED BADGE:</b> Write clear story + Add Photo + Add Amount. Our system will auto-verify you!</div>
-<button class="btn" onclick="createPost()">POST MY STORY - SHARE TO AFRICA 🌍</button>
+<div class="card"><div class="profile"><div class="p-pic" id="myPic">M</div><div><h3 id="welcomeText">Welcome Angel</h3><p id="welcomeSub" style="font-size:13px;color:#5A6577">Africa</p><span class="badge" id="myBadge">VERIFIED MEMBER</span> <span class="small" id="emailStatus"></span></div></div>
+<div id="adminBtnBox" class="hidden" style="margin-top:12px"><button class="btn btn-gold" onclick="toggleAdmin()">👑 OPEN FOUNDER ADMIN PANEL — MANAGE PEOPLE</button></div>
 </div>
 
-<div class="tabs"><button id="fAll" class="on" onclick="setFilter('all')">All Stories</button><button id="fVerified" onclick="setFilter('verified')">✅ Verified Only</button><button id="fHelp" onclick="setFilter('help')">🙏 Need Help</button></div>
-
-<div id="feed"></div>
-<p class="small">BIG ANGEL HELP - Founder: Maynard Aidan Daniel - Africa Together 2026<br>Hands for Hands - Heart Inside Heart</p>
+<div id="adminPanel" class="card admin-card hidden">
+<h3 style="color:#0A1F44">👑 FOUNDER ADMIN PANEL - BIG ANGEL APP</h3>
+<p style="font-size:13px;color:#5A6577">Only you - danielnamuhindura@gmail.com - can see this. You can Verify / Delete. You CANNOT see passwords - Firebase protects them.</p>
+<div style="display:flex;gap:8px;margin:12px 0"><div style="flex:1;background:#0A1F44;color:#fff;padding:12px;border-radius:12px;text-align:center"><b id="statUsers">0</b><br><small>Total Users</small></div><div style="flex:1;background:#C9A227;color:#0A1F44;padding:12px;border-radius:12px;text-align:center"><b id="statPosts">0</b><br><small>Total Stories</small></div><div style="flex:1;background:#0B7A43;color:#fff;padding:12px;border-radius:12px;text-align:center"><b id="statVerified">0</b><br><small>Verified</small></div></div>
+<h4>All Users - Manage People</h4><div id="adminUsers"></div>
+<h4 style="margin-top:14px">All Stories - Verify / Delete Fake</h4><div id="adminPosts"></div>
 </div>
+
+<div class="card"><h3 style="color:#0A1F44">Share Your Story — Ask For Help</h3><textarea id="postText" rows="3" placeholder="Write your true story..."></textarea><select id="postCategory"><option>Need Help — Food</option><option>Need Help — School Fees</option><option>Need Help — Hospital / Medicine</option><option>Need Help — Rent / House</option><option>I Want To Help — I Am Angel</option><option>Thank You Story</option></select><input id="postAmount" placeholder="Amount Needed e.g. R500 / $20"><p class="label">PROOF PHOTO — FOR VERIFICATION</p><input id="postImage" type="file" accept="image/*"><div class="verify-box"><b>How Verification Works:</b><br>1. Clear Story + 2. Proof Photo + 3. Amount = VERIFIED<br>Founder checks your story in Admin Panel and clicks VERIFY. Fake stories are deleted.</div><button class="btn btn-gold" onclick="createPost()">POST MY STORY</button></div>
+<div class="tabs"><button id="fAll" class="on" onclick="setFilter('all')">All Stories</button><button id="fVerified" onclick="setFilter('verified')">Verified Only</button><button id="fHelp" onclick="setFilter('help')">Need Help</button></div>
+<div id="feed"></div><p class="small">BIG ANGEL APP © 2026 — Founder: Maynard Aidan Daniel — danielnamuhindura@gmail.com<br>Africa Together • Hands for Hands • Heart Inside Heart</p></div>
 </div>
-
-<script>
-let users = JSON.parse(localStorage.getItem('bah_users')||'[]');
-let posts = JSON.parse(localStorage.getItem('bah_posts')||'[]');
-let currentUser = JSON.parse(localStorage.getItem('bah_current')||'null');
-let filter='all';
-let tempPhoto='';
-
-if(posts.length===0){
-posts=[
-{id:1,name:'Mama Grace - Uvira, DRC',cat:'Need Help - Food',text:'Hello Angels, I am a mother of 3 in Uvira. I need R400 for food for my children this week. Any help God bless you.',amount:'R400',img:'',likes:24,comments:[{name:'Angel John',text:'I will help you sister, check inbox'}],verified:true,time:'2h ago'},
-{id:2,name:'Maynard Aidan Daniel - Secunda, SA',cat:'I Want To Help - I Am Angel',text:'Welcome to BIG ANGEL HELP! Africa Together - Africa We Can! Share your true story, get verified, get help. Hands for Hands, Heart Inside Heart!',amount:'',img:'',likes:156,comments:[{name:'Angel Sarah',text:'Thank you founder! This will change Africa!'}],verified:true,time:'1h ago'},
-{id:3,name:'David - Nairobi, Kenya',cat:'Need Help - School Fees',text:'I need $50 for my school fees to write exams. I have my school letter and photo. Please help me continue school.',amount:'$50',img:'',likes:18,comments:[],verified:true,time:'5h ago'}
-];
-savePosts();
-}
-function savePosts(){localStorage.setItem('bah_posts',JSON.stringify(posts))}
-function saveUsers(){localStorage.setItem('bah_users',JSON.stringify(users))}
-function showTab(t){
-document.getElementById('loginForm').classList.toggle('hidden',t!=='login');
-document.getElementById('signupForm').classList.toggle('hidden',t!=='signup');
-document.getElementById('tabLogin').classList.toggle('on',t==='login');
-document.getElementById('tabSignup').classList.toggle('on',t==='signup');
-}
-document.getElementById('suPhoto')?.addEventListener('change',e=>{
-let r=new FileReader();r.onload=()=>tempPhoto=r.result;r.readAsDataURL(e.target.files[0]);
-});
-function signup(){
-let n=document.getElementById('suName').value.trim(),c=document.getElementById('suCountry').value.trim(),p=document.getElementById('suPass').value.trim();
-if(!n||!p){alert('Please enter Name and Password BOSS!');return}
-if(users.find(u=>u.name===n)){alert('Account already exists, please Login');showTab('login');return}
-users.push({name:n,country:c,city:document.getElementById('suCity').value,pass:p,photo:tempPhoto});
-saveUsers();alert('WELCOME ANGEL '+n+'! Account Created! Now Login!');showTab('login');document.getElementById('loginName').value=n;
-}
-function login(){
-let n=document.getElementById('loginName').value.trim(),p=document.getElementById('loginPass').value.trim();
-let u=users.find(x=>x.name===n&&x.pass===p);
-if(!u){alert('Wrong name/password. Create Account first!');return}
-currentUser=u;localStorage.setItem('bah_current',JSON.stringify(u));showApp();
-}
-function logout(){localStorage.removeItem('bah_current');currentUser=null;location.reload()}
-function showApp(){
-document.getElementById('authBox').classList.add('hidden');
-document.getElementById('appBox').classList.remove('hidden');
-document.getElementById('welcomeText').innerText='Welcome Angel '+currentUser.name+' 👼 - '+ (currentUser.country||'Africa');
-renderFeed();
-}
-function setFilter(f){filter=f;document.getElementById('fAll').className=f==='all'?'on':'';document.getElementById('fVerified').className=f==='verified'?'on':'';document.getElementById('fHelp').className=f==='help'?'on':'';renderFeed()}
-function createPost(){
-let t=document.getElementById('postText').value.trim();if(!t){alert('Write your story first BOSS!');return}
-let cat=document.getElementById('postCategory').value;let amt=document.getElementById('postAmount').value;
-let file=document.getElementById('postImage').files[0];
-let done=(img)=>{
-let verified = (t.length>20 && img!=='') || amt!=='';
-let p={id:Date.now(),name:currentUser.name+' - '+(currentUser.city||'')+', '+(currentUser.country||''),cat:cat,text:t,amount:amt,img:img||'',likes:0,comments:[],verified:verified,time:'Just now'};
-posts.unshift(p);savePosts();document.getElementById('postText').value='';document.getElementById('postAmount').value='';renderFeed();
-alert(verified?'✅ YOUR STORY POSTED + VERIFIED! People can now help you!':'✅ YOUR STORY POSTED! Add photo + amount next time for Verified Badge!');
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getDatabase, ref, push, onValue, update, remove } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
+import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, sendEmailVerification, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const ADMIN_EMAIL="danielnamuhindura@gmail.com";
+const firebaseConfig = {
+  apiKey: "AIzaSyA5yPGFoBCh9ptFerrQIjsZyR6Vm1PW_Ko",
+  authDomain: "benkstips.firebaseapp.com",
+  databaseURL: "https://benkstips-default-rtdb.firebaseio.com",
+  projectId: "benkstips",
+  storageBucket: "benkstips.firebasestorage.app",
+  messagingSenderId: "581515723508",
+  appId: "1:581515723508:web:0547a6761dfb49fc8814a1",
+  measurementId: "G-1HD02ZTR78"
 };
-if(file){let r=new FileReader();r.onload=()=>done(r.result);r.readAsDataURL(file)}else done('');
-}
-function likePost(id){let p=posts.find(x=>x.id===id);p.likes++;savePosts();renderFeed()}
-function addComment(id){
-let inp=document.getElementById('c'+id);let txt=inp.value.trim();if(!txt)return;
-let p=posts.find(x=>x.id===id);p.comments.push({name:currentUser.name,text:txt});savePosts();renderFeed();
-}
-function sharePost(id){
-let p=posts.find(x=>x.id===id);let txt='BIG ANGEL HELP - '+p.name+': '+p.text+' - Help at https://danielnamuhindura.github.io/big-angel-help/';
-if(navigator.share){navigator.share({title:'BIG ANGEL HELP',text:txt})}else{navigator.clipboard.writeText(txt);alert('Link Copied! Share on WhatsApp / Facebook B
+const app = initializeApp(firebaseConfig);
+const db = getDatabase(app);
+const auth = getAuth(app);
+let posts=[]; let allUsers=[]; let filter='all'; let currentUser=null; let currentProfile={}; let tempPhoto=''; let isAdmin=false;
+window.showTab=(t)=>{document.getElementById('loginForm').classList.toggle('hidden',t!=='login');document.getElementById('signupForm').classList.toggle('hidden',t!=='signup');document.getElementById('tabLogin').classList.toggle('on',t==='login');document.getElementById('tabSignup').classList.toggle('on',t==='signup')};
+document.getElementById('suPhoto')?.addEventListener('change',e=>{let r=new FileReader();r.onload=()=>tempPhoto=r.result;r.readAsDataURL(e.target.files[0])});
+function msg(t,ok){document.getElementById('authMsg').innerHTML=`<div class="status" style="background:${ok?'#EAF6EE':'#FDECEC'};color:${ok?'#0B4D2A':'#8A1A1A'}">${t}</div>`}
+window.signup=async()=>{
+let name=document.getElementById('suName').value.trim(),email=document.getElementById('suEmail').value.trim(),pass=document.getElementById('suPass').value;
+if(!name||!email||pass.length<6){msg('Please fill Name, Valid Email, Password 6+ characters',false);return}
+try{let cred=await createUserWithEmailAndPassword(auth,email,pass);await sendEmailVerification(cred.user);let profile={name,country:document.getElementById('suCountry').value,city:document.getElementById('suCity').value,email,photo:tempPhoto,verifiedByAdmin:false,createdAt:Date.now()};await update(ref(db,'bah_users/'+cred.user.uid),profile);msg('SUCCESS! Verification Email Sent to '+email+' — Check Inbox / Spam, Click Link, Then Login! Founder will verify you in Admin Panel.',true);showTab('login');}catch(e){msg('Error: '+e.message,false)}};
+window.login=async()=>{let email=document.getElementById('loginEmail').value.trim(),pass=document.getElementById('loginPass').value;try{let cred=await signInWithEmailAndPassword(auth,email,pass);if(!cred.user.emailVerified){msg('Please verify your email first! Check inbox for Firebase link, then Login again.',false);return}}catch(e){msg('Login Error: '+e.message,false)}};
+window.logout=async()=>{await signOut(auth);location.reload()};
+window.toggleAdmin=()=>{document.getElementById('adminPanel').classList.toggle('hidden')};
+onAuthStateChanged(auth,async(user)=>{
+if(user&&user.emailVerified){currentUser=user;isAdmin=(user.email.toLowerCase()===ADMIN_EMAIL);
+onValue(ref(db,'bah_users/'+user.uid),(snap)=>{currentProfile=snap.val()||{name:user.email,email:user.email};showApp();});
+listenPosts(); if(isAdmin) listenUsers();
+}else if(user&&!user.emailVerified){document.getElementById('authBox').classList.remove('hidden');msg('Email not verified yet. Check inbox for link from Firebase, then Login again.',false)}});
+function listenPosts(){onValue(ref(db,'bah_posts'),(snap)=>{let v=snap.val()||{};posts=Object.entries(v).map(([id,p])=>({...p,id})).reverse();renderFeed();renderAdmin();});}
+function listenUsers(){onValue(ref(db,'bah_users'),(snap)=>{let v=snap.val()||{};allUsers=Object.entries(v).map(([uid,u])=>({...u,uid}));renderAdmin();});}
+window.setFilter=(f)=>{filter=f;document.getElementById('fAll').className=f==='all'?'on':'';document.getElementById('fVerified').className=f==='verified'?'on':'';document.getElementById('fHelp').className=f==='help'?'on':'';renderFeed()};
+window.showApp=()=>{document.getElementById('authBox').classList.add('hidden');document.getElementById('appBox').classList.remove('hidden');document.getElementById('welcomeText').innerText='Welcome, '+(currentProfile.name||currentUser.email);document.getElementById('welcomeSub').innerText=(currentProfile.city||'')+', '+(currentProfile.country||'Africa')+' — '+currentUser.email;document.getElementById('myPic').innerHTML=currentProfile.photo?`<img src="${currentProfile.photo}">`:(currentProfile.name||'A')[0];document.getElementById('emailStatus').innerText='Email Verified ✓';if(isAdmin){document.getElementById('adminBtnBox').classList.remove('hidden');document.getElementById('myBadge').innerText='👑 FOUNDER & ADMIN';}renderFeed()};
+window.createPost=async()=>{let t=document.getElementById('postText').value.trim();if(!t){alert('Write your story first');return}let file=document.getElementById('postImage').files[0];let done=async(img)=>{let verified=(t.length>20&&img!=='')||document.getElementById('postAmount').value!=='';await push(ref(db,'bah_posts'),{name:(currentProfile.name||currentUser.email)+' — '+(currentProfile.city||'')+', '+(currentProfile.country||''),cat:document.getElementById('postCategory').value,text:t,amount:document.getElementById('postAmount').value,img:img||'',likes:0,comments:[],verified,adminVerified:false,time:'Just now',uid:currentUser.uid,email:currentUser.email});document.getElementById('postText').value='';document.getElementById('postAmount').value='';alert('Story Posted! Founder will check and VERIFY you in Admin Panel.')};if(file){let r=new FileReader();r.onload=()=>done(r.result);r.readAsDataURL(file)}else done('')};
+window.likePost=async(id)=>{let p=posts.find(x=>x.id===id);await update(ref(db,'bah_posts/'+id),{likes:(p.likes||0)+1})};
+window.addComment=async(id)=>{let inp=document.getElementById('c'+id);let txt=inp.value.trim();if(!txt)return;let p=posts.find(x=>x.id===id);let arr=p.comments||[];arr.push({name:currentProfile.name||currentUser.email,text:txt});await update(ref(db,'bah_posts/'+id),{comments:arr});};
+window.sharePost=(id)=>{let p=posts.find(x=>x.id===id);let txt='BIG ANGEL APP - '+p.name+': '+p.text+' - https://danielnamuhindura.github.io/big-angel-help/';if(navigator.share){navigator.share({title:'BIG ANGEL APP',text:txt})}else{navigator.clipboard.writeText(txt);alert('Link Copied! Share on WhatsApp / Facebook!')}};
+window.adminVerifyPost=async(id)=>{if(!isAdmin)return;await update(ref(db,'bah_posts/'+id),{verified:true,adminVerified:true});alert('Story VERIFIED by Founder!')};
+window.adminDeletePost=async(id)=>{if(!isAdmin)return;if(!confirm('Delete this story? Fake story will be removed.'))return;await remove(ref(db,'bah_posts/'+id));alert('Story Deleted by Founder!')};
+window.adminVerifyUser=async(uid)=>{if(!isAdmin)return;await update(ref(db,'bah_users/'+uid),{verifiedByAdmin:true});alert('User VERIFIED by Founder!')};
+window.adminDeleteUser=async(uid)=>{if(!isAdmin)return;if(!confirm('Delete this user? This removes fake person. They cannot pretend again.'))return;await remove(ref(db,'bah_users/'+uid));alert('User Deleted by Founder!')};
+function renderAdmin(){if(!isAdmin)return;document.getElementById('statUsers').innerText=allUsers.length;document.getElementById('statPosts').innerText=posts.length;document.getElementById('statVerified').innerText=posts.filter(p=>p.adminVerified||p.verified).length;document.getElementById('adminUsers').innerHTML=allUsers.map(u=>`<div class="user-row"><div style="width:48px;height:48px;border-radius:50%;overflow:hidden;background:#0A1F44;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800">${u.photo?`<img src="${u.photo}" style="width:100%;height:100%;object-fit:cover">`:(u.name||'A')[0]}</div><div style="flex:1"><b>${u.name||'No Name'}</b><br><small>${u.email||''} • ${(u.city||'')}, ${(u.country||'')}</small><br><small>${u.verifiedByAdmin?'✅ VERIFIED BY FOUNDER':'⏳ Waiting Founder Verification'}</small></div><div><button class="mini-btn" style="background:#0B7A43;color:#fff" onclick="adminVerifyUser('${u.uid}')">VERIFY</button><button class="mini-btn" style="background:#C8102E;color:#fff" onclick="adminDeleteUser('${u.uid}')">DELETE</button></div></div>`).join('')||'No users yet';document.getElementById('adminPosts').innerHTML=posts.map(p=>`<div style="padding:10px 0;border-bottom:1px solid #eee"><b>${p.name}</b> - ${p.cat}<br><small>${p.text.substring(0,120)}...</small><br><button class="mini-btn" style="background:#0B7A43;color:#fff" onclick="adminVerifyPost('${p.id}')">VERIFY STORY</button><button class="mini-btn" style="background:#C8102E;color:#fff" onclick="adminDeletePost('${p.id}')">DELETE STORY</button></div>`).join('')||'No stories yet';}
+window.renderFeed=()=>{
+let q=(document.getElementById('searchInput').value||'').toLowerCase();
+let list=posts.filter(p=>{if(filter==='verified'&&!p.verified)return false;if(filter==='help'&&p.cat.includes('I Want To Help'))return false;if(q&&!(p.text.toLowerCase().includes(q)||p.name.toLowerCase().includes(q)))return false;return true});
+document.getElementById('feed').innerHTML=list.map(p=>`<div class="card"><div class="post-top"><div class="avatar">${(p.name||'A')[0]}</div><div><b>${p.name}</b><br><span style="font-size:12px;color:#777">${p.cat} • ${p.time||''}</span> ${p.adminVerified?'<span class="badge">✅ VERIFIED BY FOUNDER</span>':p.verified?'<span class="badge">VERIFIED - Story Checked</span>':'<span class="badge2">Pending Founder Verification</span>'}</div></div><p style="margin-top:10px;font-size:15px;line-height:1.5">${p.text}</p>${p.amount?`<p style="margin-top:6px"><b style="color:#C9A227">Needed: ${p.amount}</b></p>`:''}${p.img?`<img class="post-img" src="${p.img}">`:''}<div class="actions"><button onclick="likePost('${p.id}')">Like (${p.likes||0})</button><button>Comment (${(p.comments||[]).length})</button><button onclick="sharePost('${p.id}')">Share</button></div><div>${(p.comments||[]).map(c=>`<div class="comment"><b>${c.name}:</b> ${c.text}</div>`).join('')}</div><div class="comment-box"><input id="c${p.id}" placeholder="Write a comment... I will help you!"><button onclick="addComment('${p.id}')" style="background:#0A1F44;color:white;border:none;padding:10px 14px;border-radius:10px">Send</button></div></div>`).join('')||'<div class="card">No stories yet. Be first to post!</div>';};
+</script>
+</body>
+</html>
