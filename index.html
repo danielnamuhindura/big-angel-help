@@ -1,57 +1,154 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>BIG ANGEL HELP - Africa Together</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+body{background:#f0f2f5}
+.top{background:#0a1f44;color:white;padding:12px 15px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.top b{font-size:18px}.top b span{color:#FFD700}
+.top input{padding:7px;border-radius:20px;border:none;width:38%;outline:none}
+.top button{background:#FFD700;border:none;padding:7px 12px;border-radius:20px;font-weight:bold;cursor:pointer}
+.wrap{max-width:520px;margin:auto;padding:12px}
+.card{background:white;border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.logo{text-align:center;padding:10px}
+.logo div{font-size:55px}
+.logo h1{color:#0a1f44;font-size:26px}.logo h1 span{color:#FF8C00}
+.logo p{color:#555;font-size:13px}
+input,textarea,select{width:100%;padding:11px;margin:6px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
+.btn{background:#FF8C00;color:white;border:none;padding:12px;border-radius:10px;width:100%;font-weight:bold;font-size:16px;cursor:pointer}
+.btn2{background:#0a1f44}
+.small{font-size:12px;color:#777;text-align:center;margin-top:6px}
+.post-top{display:flex;gap:10px;align-items:center}
+.avatar{width:45px;height:45px;border-radius:50%;background:#FF8C00;color:white;display:flex;align-items:center;justify-content:center;font-weight:bold;font-size:20px;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.badge{background:#00C853;color:white;font-size:11px;padding:2px 6px;border-radius:10px}
+.badge2{background:#FF9800;color:white;font-size:11px;padding:2px 6px;border-radius:10px}
+.post-img{width:100%;border-radius:12px;margin-top:10px;max-height:380px;object-fit:cover}
+.actions{display:flex;justify-content:space-between;margin-top:10px;border-top:1px solid #eee;padding-top:10px}
+.actions button{border:none;background:none;font-weight:bold;cursor:pointer;font-size:14px;padding:6px}
+.actions button.active{color:#FF8C00}
+.comment-box{display:flex;gap:6px;margin-top:10px}
+.comment-box input{flex:1}
+.comment{ background:#f0f2f5;padding:8px 10px;border-radius:10px;margin-top:7px;font-size:14px}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tabs button{flex:1;padding:10px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;background:#ddd}
+.tabs button.on{background:#0a1f44;color:white}
+.hidden{display:none}
+.verify-box{background:#E8F5E9;border:1px solid #00C853;padding:10px;border-radius:10px;font-size:13px;margin:8px 0}
+</style>
 </head>
-<body style="font-family:Arial;margin:0;background:#f4f6f8;padding-bottom:85px">
-<div style="background:white;padding:12px;text-align:center;position:sticky;top:0;border-bottom:1px solid #eee">
-<b style="font-size:22px">BIG ANGEL HELP</b>
-<p style="margin:3px;font-size:12px;color:#666">AFRICA TOGETHER - AFRICA WE CAN - Help Changes Everything</p>
+<body>
+<div class="top"><b>BIG ANGEL <span>HELP 👼</span></b><input id="searchInput" placeholder="🔍 Search stories..." oninput="renderFeed()"><button onclick="logout()">Logout</button></div>
+<div class="wrap">
+
+<!-- LOGIN / SIGNUP -->
+<div id="authBox" class="card">
+<div class="logo"><div>🤲❤️🌍</div><h1>BIG ANGEL <span>HELP</span></h1><p>Africa Together - Africa We Can - Help Changes Everything</p><p><b>Hands for Hands - Heart Inside Heart</b></p></div>
+<div class="tabs"><button id="tabLogin" class="on" onclick="showTab('login')">Login</button><button id="tabSignup" onclick="showTab('signup')">Create Account</button></div>
+<div id="loginForm">
+<input id="loginName" placeholder="Your Name">
+<input id="loginPass" type="password" placeholder="Password">
+<button class="btn btn2" onclick="login()">LOGIN - ENTER APP</button>
+<p class="small">Demo: Create account first, then login. Saved on your phone.</p>
 </div>
-<div style="max-width:600px;margin:auto;padding:15px">
-<div style="background:#0b3d91;color:white;border-radius:20px;padding:25px;text-align:center">
-<h1 style="margin:0">Someone out there needs a little help today.</h1>
-<p>Be someone's angel. Ask for help. Give help.</p>
-<div style="display:flex;gap:10px">
-<a href="#" style="flex:1;background:#FFD700;color:#000;padding:14px;border-radius:25px;text-decoration:none;font-weight:bold;text-align:center">I NEED HELP</a>
-<a href="#" style="flex:1;background:white;color:#0b3d91;padding:14px;border-radius:25px;text-decoration:none;font-weight:bold;text-align:center">I WANT TO GIVE</a>
-</div>
-<p style="font-size:12px">100% FREE FOREVER - NO FEES - NO COMMISSION</p>
-</div>
-<h3>Browse Help</h3>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;text-align:center">
-<div style="background:white;padding:14px;border-radius:15px">Bills<br><span style="font-size:11px;color:#666">Rent, Electricity, Water</span></div>
-<div style="background:white;padding:14px;border-radius:15px">Food<br><span style="font-size:11px;color:#666">Groceries, Baby Food</span></div>
-<div style="background:white;padding:14px;border-radius:15px">Health<br><span style="font-size:11px;color:#666">Medicine, Hospital</span></div>
-<div style="background:white;padding:14px;border-radius:15px">School<br><span style="font-size:11px;color:#666">Fees, Uniform</span></div>
-<div style="background:white;padding:14px;border-radius:15px">Clothes<br><span style="font-size:11px;color:#666">Clothes, Shoes</span></div>
-<div style="background:white;padding:14px;border-radius:15px">Transport<br><span style="font-size:11px;color:#666">Taxi, Bus</span></div>
-</div>
-<h3>Feed - Angels Helping</h3>
-<div style="background:white;border-radius:15px;padding:15px;margin-bottom:12px">
-<p><b>Mama Pretoria VERIFIED</b> - 2h ago - Electricity</p>
-<p>I need R200 for electricity for my kids. Please help.</p>
-<p style="color:#0b3d91;font-weight:bold">Needed: R200 - Helped: R50 - Left: R150</p>
-<a href="#" style="display:block;background:#FFD700;color:#000;text-align:center;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold">HELP THIS ANGEL</a>
-<p style="text-align:center;color:#888;font-size:13px">Like - Comment - Share - Follow</p>
-</div>
-<div style="background:white;border-radius:15px;padding:15px;margin-bottom:12px">
-<p><b>Papa Uvira VERIFIED</b> - 5h ago - Medicine - DR Congo</p>
-<p>Need medicine for my child. Please Angels help.</p>
-<p style="color:#0b3d91;font-weight:bold">Needed: R350 - Helped: R0 - Left: R350</p>
-<a href="#" style="display:block;background:#FFD700;color:#000;text-align:center;padding:12px;border-radius:25px;text-decoration:none;font-weight:bold">HELP THIS ANGEL</a>
-</div>
-<div style="background:#0b3d91;color:white;border-radius:20px;padding:20px;text-align:center">
-<h3 style="margin:0">BIG ANGEL HELP</h3>
-<p>By MAYNARD AIDAN DANIEL - Founder and CEO</p>
-<p>I am a Congolese man living in South Africa. I do not have money to help them all. But I have an IDEA. So I created BIG ANGEL HELP.</p>
-<p style="font-size:12px">100% FREE FOREVER - Founder gets NOT EVEN 1 CENT - AFRICA TOGETHER - AFRICA WE CAN</p>
+<div id="signupForm" class="hidden">
+<input id="suName" placeholder="Full Name e.g. Maynard Daniel">
+<input id="suCountry" placeholder="Country e.g. South Africa / DRC / Kenya">
+<input id="suCity" placeholder="City e.g. Secunda / Uvira">
+<input id="suPass" type="password" placeholder="Create Password">
+<input id="suPhoto" type="file" accept="image/*">
+<button class="btn" onclick="signup()">CREATE MY ACCOUNT 👼</button>
 </div>
 </div>
-<div style="position:fixed;bottom:0;left:0;right:0;background:white;display:flex;justify-content:space-around;padding:12px;border-top:1px solid #eee;text-align:center">
-<span>Home</span><span>Search</span><span style="background:#FFD700;padding:10px 16px;border-radius:50%">+</span><span>Chat</span><span>Profile</span>
+
+<!-- MAIN APP -->
+<div id="appBox" class="hidden">
+<div class="card logo"><div>🤲❤️🌍</div><h3 id="welcomeText">Welcome Angel!</h3><p>Share your story. Get verified. Get help.</p></div>
+
+<div class="card">
+<h3>🙏 Share Your Story - Ask For Help</h3>
+<textarea id="postText" rows="3" placeholder="Write your story... e.g. I am Mama in Uvira, I need R500 for my child's school fees..."></textarea>
+<select id="postCategory"><option>Need Help - Food</option><option>Need Help - School Fees</option><option>Need Help - Hospital / Medicine</option><option>Need Help - Rent / House</option><option>I Want To Help - I Am Angel</option><option>Thank You Story</option></select>
+<input id="postAmount" placeholder="Amount Needed e.g. R500 / $20 (optional)">
+<input id="postImage" type="file" accept="image/*">
+<div class="verify-box">✅ <b>To Get VERIFIED BADGE:</b> Write clear story + Add Photo + Add Amount. Our system will auto-verify you!</div>
+<button class="btn" onclick="createPost()">POST MY STORY - SHARE TO AFRICA 🌍</button>
 </div>
-</body>
-</html>
+
+<div class="tabs"><button id="fAll" class="on" onclick="setFilter('all')">All Stories</button><button id="fVerified" onclick="setFilter('verified')">✅ Verified Only</button><button id="fHelp" onclick="setFilter('help')">🙏 Need Help</button></div>
+
+<div id="feed"></div>
+<p class="small">BIG ANGEL HELP - Founder: Maynard Aidan Daniel - Africa Together 2026<br>Hands for Hands - Heart Inside Heart</p>
+</div>
+</div>
+
+<script>
+let users = JSON.parse(localStorage.getItem('bah_users')||'[]');
+let posts = JSON.parse(localStorage.getItem('bah_posts')||'[]');
+let currentUser = JSON.parse(localStorage.getItem('bah_current')||'null');
+let filter='all';
+let tempPhoto='';
+
+if(posts.length===0){
+posts=[
+{id:1,name:'Mama Grace - Uvira, DRC',cat:'Need Help - Food',text:'Hello Angels, I am a mother of 3 in Uvira. I need R400 for food for my children this week. Any help God bless you.',amount:'R400',img:'',likes:24,comments:[{name:'Angel John',text:'I will help you sister, check inbox'}],verified:true,time:'2h ago'},
+{id:2,name:'Maynard Aidan Daniel - Secunda, SA',cat:'I Want To Help - I Am Angel',text:'Welcome to BIG ANGEL HELP! Africa Together - Africa We Can! Share your true story, get verified, get help. Hands for Hands, Heart Inside Heart!',amount:'',img:'',likes:156,comments:[{name:'Angel Sarah',text:'Thank you founder! This will change Africa!'}],verified:true,time:'1h ago'},
+{id:3,name:'David - Nairobi, Kenya',cat:'Need Help - School Fees',text:'I need $50 for my school fees to write exams. I have my school letter and photo. Please help me continue school.',amount:'$50',img:'',likes:18,comments:[],verified:true,time:'5h ago'}
+];
+savePosts();
+}
+function savePosts(){localStorage.setItem('bah_posts',JSON.stringify(posts))}
+function saveUsers(){localStorage.setItem('bah_users',JSON.stringify(users))}
+function showTab(t){
+document.getElementById('loginForm').classList.toggle('hidden',t!=='login');
+document.getElementById('signupForm').classList.toggle('hidden',t!=='signup');
+document.getElementById('tabLogin').classList.toggle('on',t==='login');
+document.getElementById('tabSignup').classList.toggle('on',t==='signup');
+}
+document.getElementById('suPhoto')?.addEventListener('change',e=>{
+let r=new FileReader();r.onload=()=>tempPhoto=r.result;r.readAsDataURL(e.target.files[0]);
+});
+function signup(){
+let n=document.getElementById('suName').value.trim(),c=document.getElementById('suCountry').value.trim(),p=document.getElementById('suPass').value.trim();
+if(!n||!p){alert('Please enter Name and Password BOSS!');return}
+if(users.find(u=>u.name===n)){alert('Account already exists, please Login');showTab('login');return}
+users.push({name:n,country:c,city:document.getElementById('suCity').value,pass:p,photo:tempPhoto});
+saveUsers();alert('WELCOME ANGEL '+n+'! Account Created! Now Login!');showTab('login');document.getElementById('loginName').value=n;
+}
+function login(){
+let n=document.getElementById('loginName').value.trim(),p=document.getElementById('loginPass').value.trim();
+let u=users.find(x=>x.name===n&&x.pass===p);
+if(!u){alert('Wrong name/password. Create Account first!');return}
+currentUser=u;localStorage.setItem('bah_current',JSON.stringify(u));showApp();
+}
+function logout(){localStorage.removeItem('bah_current');currentUser=null;location.reload()}
+function showApp(){
+document.getElementById('authBox').classList.add('hidden');
+document.getElementById('appBox').classList.remove('hidden');
+document.getElementById('welcomeText').innerText='Welcome Angel '+currentUser.name+' 👼 - '+ (currentUser.country||'Africa');
+renderFeed();
+}
+function setFilter(f){filter=f;document.getElementById('fAll').className=f==='all'?'on':'';document.getElementById('fVerified').className=f==='verified'?'on':'';document.getElementById('fHelp').className=f==='help'?'on':'';renderFeed()}
+function createPost(){
+let t=document.getElementById('postText').value.trim();if(!t){alert('Write your story first BOSS!');return}
+let cat=document.getElementById('postCategory').value;let amt=document.getElementById('postAmount').value;
+let file=document.getElementById('postImage').files[0];
+let done=(img)=>{
+let verified = (t.length>20 && img!=='') || amt!=='';
+let p={id:Date.now(),name:currentUser.name+' - '+(currentUser.city||'')+', '+(currentUser.country||''),cat:cat,text:t,amount:amt,img:img||'',likes:0,comments:[],verified:verified,time:'Just now'};
+posts.unshift(p);savePosts();document.getElementById('postText').value='';document.getElementById('postAmount').value='';renderFeed();
+alert(verified?'✅ YOUR STORY POSTED + VERIFIED! People can now help you!':'✅ YOUR STORY POSTED! Add photo + amount next time for Verified Badge!');
+};
+if(file){let r=new FileReader();r.onload=()=>done(r.result);r.readAsDataURL(file)}else done('');
+}
+function likePost(id){let p=posts.find(x=>x.id===id);p.likes++;savePosts();renderFeed()}
+function addComment(id){
+let inp=document.getElementById('c'+id);let txt=inp.value.trim();if(!txt)return;
+let p=posts.find(x=>x.id===id);p.comments.push({name:currentUser.name,text:txt});savePosts();renderFeed();
+}
+function sharePost(id){
+let p=posts.find(x=>x.id===id);let txt='BIG ANGEL HELP - '+p.name+': '+p.text+' - Help at https://danielnamuhindura.github.io/big-angel-help/';
+if(navigator.share){navigator.share({title:'BIG ANGEL HELP',text:txt})}else{navigator.clipboard.writeText(txt);alert('Link Copied! Share on WhatsApp / Facebook B
